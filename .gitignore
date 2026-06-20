@@ -1,0 +1,15 @@
+# Carpeta interna de Claude (no es parte del proyecto)
+.claude/
+
+# Configuración local de PhpStorm (específica de cada máquina)
+.idea/
+
+# Archivos de sistema Windows
+Thumbs.db
+desktop.ini
+
+# Logs de PHP/Apache
+*.log
+
+# Archivos de entorno con credenciales (si los usaras)
+.env
